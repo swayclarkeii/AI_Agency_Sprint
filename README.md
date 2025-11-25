@@ -1,3 +1,16 @@
+# AI Agency Sprint
+
+## 🎤 Voice-to-Text Dictation Tool
+
+Quickly dictate audio from your microphone and have it transcribed using OpenAI Whisper.
+
+**Quick Start:**
+```bash
+./dictate
+```
+
+See [docs/DICTATION.md](docs/DICTATION.md) for full documentation.
+
 ─────────────────────────────────────────────────────────────
 📂 FETCHER v4 → (raw data)
 ─────────────────────────────────────────────────────────────
