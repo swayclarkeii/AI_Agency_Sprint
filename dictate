@@ -1,0 +1,13 @@
+#!/bin/bash
+# Voice-to-Text Dictation Wrapper Script
+# Quick access to the dictation tool
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+
+# Activate virtual environment if it exists
+if [ -f "$SCRIPT_DIR/venv/bin/activate" ]; then
+    source "$SCRIPT_DIR/venv/bin/activate"
+fi
+
+# Run the dictation script
+python "$SCRIPT_DIR/scripts/dictate.py" "$@"
